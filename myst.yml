@@ -19,7 +19,7 @@ project:
     - title: Gamma Regression
       children:
         - file: 2.gamma/1.basic-model.ipynb
-    #    - file: 2.binomial-logistic/2.R.ipynb
+        - file: 2.gamma/4.R.ipynb
     - file: summary
 site:
   template: book-theme
