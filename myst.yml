@@ -20,6 +20,7 @@ project:
       children:
         - file: 2.gamma/1.basic-model.ipynb
         - file: 2.gamma/2.parameter-interpretation.ipynb
+        - file: 2.gamma/3.assumptions-inference.ipynb
         - file: 2.gamma/4.R.ipynb
     - file: summary
 site:
